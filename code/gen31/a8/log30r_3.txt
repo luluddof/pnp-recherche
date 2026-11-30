@@ -1,0 +1,7 @@
+0.99997
+prefix output set check ok
+window cost 238960
+halved by symmetry: 1735 -> 872
+n=32 d=7 outputs=872 unsorted=856 sumw=9158 maxw=28
+TIMEOUT in solve, 575.0s
+RESULT TIMEOUT

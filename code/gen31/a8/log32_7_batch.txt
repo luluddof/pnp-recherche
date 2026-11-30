@@ -1,0 +1,115 @@
+--- idx 1 |S|=1004
+halved by symmetry: 1004 -> 505
+n=32 d=6 outputs=505 unsorted=488 sumw=4832 maxw=25
+UNSAT after 488 outputs, 3.7s
+RESULT 1 None
+--- idx 2 |S|=1004
+halved by symmetry: 1004 -> 506
+n=32 d=6 outputs=506 unsorted=491 sumw=4839 maxw=25
+UNSAT after 491 outputs, 2.8s
+RESULT 2 None
+--- idx 3 |S|=1006
+halved by symmetry: 1006 -> 507
+n=32 d=6 outputs=507 unsorted=491 sumw=4909 maxw=25
+UNSAT after 491 outputs, 3.3s
+RESULT 3 None
+--- idx 4 |S|=1006
+halved by symmetry: 1006 -> 506
+n=32 d=6 outputs=506 unsorted=489 sumw=4871 maxw=25
+UNSAT after 489 outputs, 4.1s
+RESULT 4 None
+--- idx 5 |S|=1006
+halved by symmetry: 1006 -> 507
+n=32 d=6 outputs=507 unsorted=492 sumw=4865 maxw=26
+UNSAT after 492 outputs, 2.6s
+RESULT 5 None
+--- idx 6 |S|=1006
+halved by symmetry: 1006 -> 507
+n=32 d=6 outputs=507 unsorted=492 sumw=4953 maxw=25
+UNSAT after 492 outputs, 2.3s
+RESULT 6 None
+--- idx 7 |S|=1006
+halved by symmetry: 1006 -> 507
+n=32 d=6 outputs=507 unsorted=491 sumw=4857 maxw=25
+UNSAT after 491 outputs, 2.5s
+RESULT 7 None
+--- idx 8 |S|=1006
+halved by symmetry: 1006 -> 507
+n=32 d=6 outputs=507 unsorted=491 sumw=4888 maxw=25
+UNSAT after 491 outputs, 2.4s
+RESULT 8 None
+--- idx 9 |S|=1006
+halved by symmetry: 1006 -> 507
+n=32 d=6 outputs=507 unsorted=490 sumw=4936 maxw=26
+UNSAT after 490 outputs, 2.3s
+RESULT 9 None
+--- idx 10 |S|=1006
+halved by symmetry: 1006 -> 507
+n=32 d=6 outputs=507 unsorted=492 sumw=4865 maxw=26
+UNSAT after 492 outputs, 2.3s
+RESULT 10 None
+--- idx 11 |S|=1006
+halved by symmetry: 1006 -> 507
+n=32 d=6 outputs=507 unsorted=490 sumw=4936 maxw=26
+UNSAT after 490 outputs, 2.9s
+RESULT 11 None
+--- idx 12 |S|=1008
+halved by symmetry: 1008 -> 508
+n=32 d=6 outputs=508 unsorted=493 sumw=4952 maxw=28
+UNSAT after 493 outputs, 3.2s
+RESULT 12 None
+--- idx 13 |S|=1008
+halved by symmetry: 1008 -> 508
+n=32 d=6 outputs=508 unsorted=492 sumw=4937 maxw=28
+UNSAT after 492 outputs, 2.6s
+RESULT 13 None
+--- idx 14 |S|=1008
+halved by symmetry: 1008 -> 508
+n=32 d=6 outputs=508 unsorted=492 sumw=4942 maxw=28
+UNSAT after 492 outputs, 3.2s
+RESULT 14 None
+--- idx 15 |S|=1008
+halved by symmetry: 1008 -> 508
+n=32 d=6 outputs=508 unsorted=493 sumw=4981 maxw=26
+UNSAT after 493 outputs, 2.9s
+RESULT 15 None
+--- idx 16 |S|=1008
+halved by symmetry: 1008 -> 508
+n=32 d=6 outputs=508 unsorted=492 sumw=4914 maxw=26
+UNSAT after 492 outputs, 3.2s
+RESULT 16 None
+--- idx 17 |S|=1008
+halved by symmetry: 1008 -> 508
+n=32 d=6 outputs=508 unsorted=491 sumw=4945 maxw=27
+UNSAT after 491 outputs, 2.9s
+RESULT 17 None
+--- idx 18 |S|=1008
+halved by symmetry: 1008 -> 508
+n=32 d=6 outputs=508 unsorted=492 sumw=4937 maxw=28
+UNSAT after 492 outputs, 2.9s
+RESULT 18 None
+--- idx 19 |S|=1008
+halved by symmetry: 1008 -> 508
+n=32 d=6 outputs=508 unsorted=492 sumw=4882 maxw=25
+UNSAT after 492 outputs, 4.8s
+RESULT 19 None
+--- idx 20 |S|=1008
+halved by symmetry: 1008 -> 508
+n=32 d=6 outputs=508 unsorted=492 sumw=4913 maxw=25
+UNSAT after 492 outputs, 3.6s
+RESULT 20 None
+--- idx 21 |S|=1008
+halved by symmetry: 1008 -> 508
+n=32 d=6 outputs=508 unsorted=493 sumw=4867 maxw=26
+UNSAT after 493 outputs, 4.3s
+RESULT 21 None
+--- idx 22 |S|=1008
+halved by symmetry: 1008 -> 508
+n=32 d=6 outputs=508 unsorted=492 sumw=4945 maxw=26
+UNSAT after 492 outputs, 3.7s
+RESULT 22 None
+--- idx 23 |S|=1010
+halved by symmetry: 1010 -> 509
+n=32 d=6 outputs=509 unsorted=492 sumw=4980 maxw=27
+UNSAT after 492 outputs, 4.4s
+RESULT 23 None

@@ -1,0 +1,7 @@
+1.0
+prefix output set check ok
+window cost 370596
+halved by symmetry: 2237 -> 1121
+n=30 d=7 outputs=1121 unsorted=1105 sumw=13262 maxw=27
+UNSAT after 1105 outputs, 438.5s
+RESULT None

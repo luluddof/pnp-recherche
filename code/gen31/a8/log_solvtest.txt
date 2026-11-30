@@ -1,0 +1,9 @@
+== kissat404 16:12:58
+n=28 d=7 outputs=928 unsorted=901 sumw=8686 maxw=23
+== minisat22 16:16:58
+n=28 d=7 outputs=467 unsorted=453 sumw=4362 maxw=23
+it 1: added=453 clauses~971187 bad=0 t=46.2s
+== glucose4 16:17:46
+n=28 d=7 outputs=467 unsorted=453 sumw=4362 maxw=23
+it 1: added=453 clauses~971187 bad=0 t=184.3s
+DONE

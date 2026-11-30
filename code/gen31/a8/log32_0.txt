@@ -1,0 +1,3 @@
+prefix output set check ok
+window cost 261344
+n=32 d=7 outputs=1787 unsorted=1754 sumw=19376 maxw=29
