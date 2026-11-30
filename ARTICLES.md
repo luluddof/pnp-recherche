@@ -180,6 +180,16 @@ Ce fichier liste **tout ce qui peut entrer dans un article**, présent ou futur.
 | **Limites** | Petits ordres seulement (d ≤ 6) ; pas de borne linéaire générale. Nouveauté vérifiée rapidement (version publiée de Karam non lue). |
 | **Avis honnête** | Progrès partiel réel sur une question publiée ; matière pour une note courte, après une relecture humaine et une recherche d'antériorité plus complète. À traiter après la validation de l'article 1. |
 
+### B9 — Un contre-exemple à la conjecture d'Iarrobino-Kanev et à la conjecture 2.13 de Blekherman-Wesner (13 points de P⁶)
+
+| | |
+|---|---|
+| **Résultat** | Pour 13 points généraux Z de P⁶ : h₄(I_Z²) = 92 au lieu de la valeur conjecturée 91 (multiplication S²(I_Z(2)) → S₄ de noyau 2 au lieu de 1). Explication géométrique : un solide de del Pezzo quintique V₅ = {Pf(M) = 0} par les 13 points donne un élément de noyau supplémentaire. Conséquences : la conjecture 2.13 de Blekherman-Wesner (persistance quadratique, pas à pas) échoue pour ν₂(P⁶) à l'étape 13 ; réponse à la question 6.1(iii) de Blekherman-Iliman-Kubitzke pour les quartiques en 7 variables (premier écart entre les faces des cônes positif et SOS à 13 points). Aussi : table de qp(ν_d(P^n)) (d = 2, n ≤ 18, et d'autres cas) et formule close conditionnelle pour d = 2. |
+| **Niveau** | P+ (G31-A1, relu par G31-R3 ; preuve assistée par ordinateur : borne supérieure par calcul exact sur ℚ ; borne inférieure par construction + certificat de dominance relevé par Hensel, réécrit indépendamment). |
+| **Fichiers** | `code/gen31/a1/notes.md`, `code/gen31/a1/bin/proof.py`, `code/gen31/r3/notes.md`, `code/gen31/r3/bin/` |
+| **Limites** | Antériorité : non trouvée, mais le livre d'Iarrobino-Kanev (LNM 1721) et Geramita-Gimigliano-Pitteloud (1995) n'ont pas été consultés ; BIK §6 annonçaient un « surcompte » possible sans exemple. Aucune relecture humaine. |
+| **Avis honnête** | Le résultat le plus solide et le plus intéressant de la chasse aux problèmes ouverts : un contre-exemple explicite et vérifié à une conjecture publiée. Avant toute diffusion : consulter le livre IK et GGP, puis une relecture humaine (géomètre algébriste). Matière pour une note courte. À traiter après la validation de l'article 1. |
+
 ### B4 — Bibliothèque Lean d'outils génériques
 
 | | |
@@ -221,6 +231,7 @@ Ce fichier liste **tout ce qui peut entrer dans un article**, présent ou futur.
 |---|---|
 | 24/11/2026 | Création du registre après la génération 18. Articles 1, 2, 3 ; candidats B1 à B4. |
 | 25/11/2026 | G29-H1 (relu par G29-R3, P+) : famille de Majorana (meilleures paires équilibrées connues pour N = 2^k, k = 5 à 31 sauf k = 18 ; B2) ; coin de Bell = cas ouvert de Servedio-Viola. G29-X1, X2 : autres croisements, P_3 ; aucun gain. Non relus. |
+| 30/11/2026 | G31-A1 + G31-R3 : nouveau candidat B9 (contre-exemple Iarrobino-Kanev / Blekherman-Wesner 2.13), P+. |
 | 30/11/2026 | G31-A5 : preuves de conjectures de l'OEIS (contributions OEIS possibles, pas un article ; non relu ; non soumis). |
 | 30/11/2026 | G31-A6 + G31-R1 : nouveau candidat B8 (question 1.3 de Karam, d ≤ 5), P+. |
 | 25/11/2026 | G29-U1 : seconde relecture indépendante du critère du coin (B7) : confirmé. |
