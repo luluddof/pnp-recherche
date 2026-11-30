@@ -48,6 +48,10 @@ Priorité recommandée : pistes A et B, puis Q1\*.
 | G31-A2 | 🔄 **Conjectures de Ramsey ordonné 4.13 et 4.22** | Valeurs exactes par SAT, construction générale de la borne inférieure, preuve de la borne supérieure, ou contre-exemple. | G31-E2 |
 | G31-A3 | 🔄 **Erdős #86 : ex(Q7, C4) ∈ [304, 308]** | Énumération des moitiés Q6 par SAT et recollement, ou SAT global avec symétries ; certificats. | G31-E1 |
 | G31-A4 | 🔄 **Formule entière de sommes de carrés [10, 17, 28]** | Existence d'une matrice intercalaire signée 10 × 17 à 28 couleurs (ouverte depuis 2018) ; ou autre case étoilée de la table. | G31-E3 |
+| G31-A5 | 🔄 **Fonctions génératrices conjecturées de l'OEIS (Bala)** | A048285, A118301, A053253, A113411, A033686, A143062, A292042, A158691, puis d'autres : statut, contrôle, preuve. | G31-E2 |
+| G31-A6 | 🔄 **Problème 13 de Naslund / question 1.3 de Karam** | Rang relatif à une famille de partitions du tenseur diagonal ; cas d = 4 ; valeurs exactes et borne inférieure linéaire. | G31-E3 |
+| G31-A7 | 🔄 **Erdős #85 : f(49)** | Graphe sans C4 à 49 sommets de degré minimum 7 ? (⇔ R(C4, K_{1,42}) = 50) ; SAT avec structure forcée, ou construction depuis ER_7. | G31-E1 |
+| G31-A8 | 🔄 **Réseaux de tri de profondeur 13 pour 29 à 32 canaux** | Méthode de Wang (préfixes symétriques + SAT) ; vérification par le principe 0-1. | G31-E2 |
 | G31-E1 | ✅ **Problèmes ouverts : base d'Erdős** (fini) | Candidats : #86 (ex(Q7, C4) ∈ [304, 308]), #85 (f(49)), #624 (N(4), n = 12), #112 (k(4,4), k(3,5)). Forte concurrence d'IA sur le forum. `code/gen31/e1/notes.md` | Consigne du 30/11 |
 | G31-E2 | ✅ **Problèmes ouverts : OEIS et algorithmique** (fini) | Candidats : conjectures de Ramsey ordonné 4.13 et 4.22 ; réseaux de tri de profondeur 13 pour 29 à 32 canaux ; fonctions génératrices de Bala (OEIS) ; A034917 a(13). `code/gen31/e2/notes.md` | Consigne du 30/11 |
 | G31-E3 | ✅ **Problèmes ouverts proches de nos outils** (fini) | Candidats : persistance quadratique des Veronese (conjecture 2.13 peut-être fausse) ; BSR ≤ mn − 3 ; [10, 17, 28] ; rang PT sur GF(2) ; Naslund 13. `code/gen31/e3/notes.md` | Consigne du 30/11 |
