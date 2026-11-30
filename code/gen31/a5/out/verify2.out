@@ -1,0 +1,15 @@
+A138155 True
+A138155 True
+A097042 (True, True)
+A376628 (True, True, True, True)
+A118302 (True, True)
+A203568 (True, True)
+A138265 (True, True)
+A179525 (True, True, True)
+A289313 (True, True)
+A207569 (True, True, False, True)
+N 200 K 90
+
+real	0m13.151s
+user	0m8.854s
+sys	0m0.007s

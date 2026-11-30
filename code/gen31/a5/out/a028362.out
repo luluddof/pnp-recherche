@@ -1,0 +1,3 @@
+A028362 CF == prod(1+2^i) True  data True 16
+Rogers-Szego identity n<=7: True
+symbolic q: True

@@ -1,0 +1,5 @@
+A097042 def == 1+2L: True
+A053254 conj: True True
+A163945: True
+A171814: True
+A215066: True True [1, Fraction(1, 1), Fraction(7, 1), Fraction(127, 1), Fraction(4315, 1), Fraction(235831, 1), Fraction(18911467, 1), Fraction(2091412807, 1)]
