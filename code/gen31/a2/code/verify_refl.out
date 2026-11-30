@@ -1,0 +1,8 @@
+R_ref(AP_3, MC_15) >= 29 [conj floor=29]: n=28, red MC/blue AP check (True, 'ok'), blue reversed AP present False (0.5s)
+R_ref(AP_3, MC_16) >= 31 [conj floor=31]: n=30, red MC/blue AP check (True, 'ok'), blue reversed AP present False (0.6s)
+R_ref(AP_4, MC_11) >= 31 [conj floor=31]: n=30, red MC/blue AP check (True, 'ok'), blue reversed AP present False (0.2s)
+R_ref(AP_5, MC_9) >= 34 [conj floor=34]: n=33, red MC/blue AP check (True, 'ok'), blue reversed AP present False (0.3s)
+R_ref(AP_6, MC_8) >= 37 [conj floor=37]: n=36, red MC/blue AP check (True, 'ok'), blue reversed AP present False (0.3s)
+R_ref(AP_8, MC_6) >= 38 [conj floor=38]: n=37, red MC/blue AP check (True, 'ok'), blue reversed AP present False (1.7s)
+R_ref(AP_9, MC_4) >= 28 [conj floor=28]: n=27, red MC/blue AP check (True, 'ok'), blue reversed AP present False (0.6s)
+R_ref(AP_9, MC_5) >= 36 [conj floor=36]: n=35, red MC/blue AP check (True, 'ok'), blue reversed AP present False (3.4s)

@@ -1,0 +1,4 @@
+K 4 7 n 22 parts [3, 4, 5, 5, 5] True 6.1s
+(True, 'ok')
+FOUND 3,4,5,5,5
+done

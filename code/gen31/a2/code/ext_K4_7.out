@@ -1,0 +1,15 @@
+0 ********CDCDCCEEEEABAB False 
+1 C********DCDCCEEEEABAB False 
+2 CD********CDCCEEEEABAB False 
+3 CDC********DCCEEEEABAB False 
+4 CDCD********CCEEEEABAB False 
+5 CDCDC********CEEEEABAB False 
+6 CDCDCC********EEEEABAB False 
+7 CDCDCCE********EEEABAB False 
+8 CDCDCCEE********EEABAB False 
+9 CDCDCCEEE********EABAB False 
+10 CDCDCCEEEE********ABAB False 
+11 CDCDCCEEEEA********BAB False 
+12 CDCDCCEEEEAB********AB False 
+13 CDCDCCEEEEABA********B False 
+14 CDCDCCEEEEABAB******** False 
