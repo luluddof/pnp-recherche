@@ -1,0 +1,1 @@
+(10, 16, 28) cms {'diag': '3'} diag 3 vars 29072 clauses 1008051 xors 5400

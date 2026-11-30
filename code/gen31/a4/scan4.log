@@ -1,0 +1,16 @@
+150 5 10 19 29 I3 140 cadical195: result False time 10.9 
+150 5 10 19 29 P3 140 cadical195: result False time 0.0 
+150 6 10 19 29 none 140 cadical195 basisA: result False time 0.7 
+150 5 10 20 29 I3 140 cadical195: result False time 2.6 
+150 5 10 20 29 P3 140 cadical195: result False time 0.0 
+150 6 10 20 29 none 140 cadical195 basisA: result False time 0.7 
+150 5 11 17 31 I1 140 cadical195: 
+150 6 11 17 31 none 140 cadical195 basisA: result False time 1.0 
+150 5 11 18 31 I1 140 cadical195: 
+150 6 11 18 31 none 140 cadical195 basisA: result False time 1.2 
+150 5 11 19 31 I1 140 cadical195: 
+150 6 11 19 31 none 140 cadical195 basisA: result False time 1.2 
+150 5 11 20 31 I1 140 cadical195: 
+150 6 11 20 31 none 140 cadical195 basisA: result False time 0.8 
+150 5 11 17 30 I2 140 cadical195: 
+150 6 11 17 30 none 140 cadical195 basisA: result False time 1.2 

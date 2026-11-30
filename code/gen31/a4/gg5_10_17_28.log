@@ -1,0 +1,23 @@
+m 5 (10, 17, 28) R4 vars 1920 clauses 67867 quads 7936
+result False time 2.6
+m 5 (10, 17, 28) R3a vars 1920 clauses 67867 quads 7936
+result False time 1.9
+m 5 (10, 17, 28) R3b vars 1920 clauses 67867 quads 7936
+Exception in thread Thread-1:
+result False time 312.4
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/threading.py", line 1044, in _bootstrap_inner
+    self.run()
+    ~~~~~~~~^^
+  File "/usr/local/lib/python3.13/threading.py", line 1345, in run
+    self.function(*self.args, **self.kwargs)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/claude-0/-home-user-pnp-recherche/2d12e629-e6d2-542b-bfc0-8b766f57383f/scratchpad/gen31/a4/bin/gg_sat.py", line 39, in <lambda>
+    tm=threading.Timer(tl,lambda: sol.interrupt()); tm.start(); res=sol.solve_limited(expect_interrupt=True); tm.cancel()
+                                  ~~~~~~~~~~~~~^^
+  File "/root/.local/lib/python3.13/site-packages/pysat/solvers.py", line 1214, in interrupt
+    self.solver.interrupt()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "/root/.local/lib/python3.13/site-packages/pysat/solvers.py", line 2838, in interrupt
+    raise NotImplementedError('Limited solve is currently unsupported by CaDiCaL.')
+NotImplementedError: Limited solve is currently unsupported by CaDiCaL.

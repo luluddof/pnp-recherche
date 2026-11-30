@@ -1,0 +1,2 @@
+(10, 16, 28) cms {'diag': '1'} diag 1 vars 29072 clauses 1008049 xors 5400
+result None time 103.4
