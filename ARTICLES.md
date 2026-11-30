@@ -206,7 +206,7 @@ Ce fichier liste **tout ce qui peut entrer dans un article**, présent ou futur.
 - **Statut : E + P, NON RELU** (relecture G31-R6 et certification DRAT G31-A3c lancées le 30/11/2026).
 - **Contenu :** lemme de découpage (König) ; ex(Q6, C4) = 132 revérifié et classification des 122 orbites extrémales ; 2 211 orbites de graphes maximaux à 131 arêtes (certifiées DRAT) ; analyse de cas pour 305 ; borne inférieure 304 (construction connue, revérifiée).
 - **Avant :** 304 ≤ ex(Q7, C4) ≤ 308 (forum erdosproblems.com, 27/08/2026).
-- **Faiblesses :** étape 9b : 40 281 instances SAT, 11 seulement avec DRAT ; analyse de cas écrite par un seul agent.
+- **Faiblesses :** analyse de cas écrite par un seul agent (relecture G31-R6 en cours). Étape 9b : les 40 281 instances ont une preuve DRAT vérifiée (G31-A3c, 30/11/2026).
 - **Fichiers :** `code/gen31/a3/`, `code/gen31/a3b/SUMMARY.md`.
 - **Règle :** aucune publication et aucun message sur le forum sans décision de l'auteur.
 

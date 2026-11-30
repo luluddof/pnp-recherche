@@ -39,3 +39,25 @@ Data dir (this dir): /tmp/claude-0/-home-user-pnp-recherche/2d12e629-e6d2-542b-b
 
 ## Timeline
 - 21:41 run started (2 workers, nice 19). First ~190 instances: mean solve+check ~0.8 s wall, proofs up to ~8 MB.
+- 21:43 resume test (kill + restart), see above. Bug fixed before the restart: done_ids() read the wrong log column
+  (did not affect any result: it only decides which ids to skip; final audit shows each id logged exactly once).
+- 23:49 RUN COMPLETE. Both workers finished (worker0.finished, worker1.finished), no STOP file.
+
+## RESULT (E-DRAT)
+- 40,281 / 40,281 instances: cadical 3.1.0 "UNSATISFIABLE" (exit 20) and drat-trim "s VERIFIED". 0 SAT, 0 failed,
+  0 trivial/skipped, 0 not done.
+- Audit of log_all.txt (= log_w0 + log_w1 sorted by id; sha256 8889b0d4afa6decb630ea5c351da2731c64c51def292be852249ddb7cfdd46d9):
+  40,281 lines, ids exactly 0..40280 once each, per-ai counts = dry run = a3b two_main.log / count_two.pkl.
+- Wall time: 21:41 -> 23:49 (2 h 08 min) on 2 workers at nice 19. Sum of solver wall time 7,132 s, drat-trim 5,357 s
+  (mean 0.31 s/instance); max solve 67.6 s, max check 47.6 s; largest proof 86.9 MB; 10.2 GB of proofs written and deleted.
+  (A3b's estimate of ~2 s/instance, ~22 CPU-h, was pessimistic.)
+- Input data sha256: P6.npy 02ce684912ebef9426c0ab56efcd5979a77580eee8f30ac5914bad95359f9d51,
+  q6orb132_good.pkl 9f9578ef27d6fbe6e07d48a536537c3d6af2d8eea0ee1ab64add0223abaf6468.
+- Remark: 40,237 distinct CNF sha256 for 40,281 ids (44 hash collisions = identical CNFs for distinct configurations).
+  Checked on 4 of the 44 pairs only (src/dupcheck.py): the two fixed graphs differ only in 12 edges inside the fixed region whose
+  squares are fully fixed or already dead, with identical direction/facet counts, so the constraints on the 144 free
+  edges coincide. Not an error; each id was solved and checked on its own.
+- Archived log: /home/user/pnp-recherche/code/gen31/a3c/drat_log_all.txt.gz
+- Scope: this certifies only that the CNFs produced by the q7two.py encoding are UNSAT. The proof that these
+  40,281 configurations cover the pure (132,130) case, and that the encoding models it correctly, is a separate
+  question (G31-R6 review). The ai=0 CNFs use seqcounter (as A3b's run did), all others kmtotalizer.
