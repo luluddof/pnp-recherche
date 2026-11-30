@@ -170,6 +170,16 @@ Ce fichier liste **tout ce qui peut entrer dans un article**, présent ou futur.
 | **Limites** | Aucune famille de pièces connue n'a de pente finie au coin (l'annexe B donne δ = η²/4, γ = 1/2 ; G27-T3, G28-C1 : toutes les familles testées ont un coin quadratique). Côté OpenAI : pas d'analogue (G28-O1). Le coin de Bell équivaut à un cas ouvert de Servedio-Viola (G29-H1, non relu). Théorème S′ (G28-C2, relu par G28-R2 : P+, renforcé : p ≥ N²·Pr[L₁ − L₂ > u]) : toute construction symétrique, locale ou en bande a un coin quadratique ; un coin linéaire de Bell serait un nouveau résultat de non-rigidité de Walsh-Hadamard (réduction confirmée). Si un coin de pente c ≤ 4 existait, il compterait dès log₂ m ≈ 100 à 900 (G28-O1, non relu). Ce n'est pas une borne inférieure pour les algorithmes. Gains seulement à des tailles astronomiques. |
 | **Avis honnête** | Changement de cible important pour le projet : le problème ouvert devient « rigidité de rang de Kronecker du swap » au coin, et non plus le problème 12 de Naslund au point équilibré. Aujourd'hui : une section d'un article ou une note courte, seulement si une relecture humaine confirme le lemme U. |
 
+### B8 — Bornes inférieures linéaires pour la question 1.3 de Karam (problème 13 de Naslund) en petit ordre
+
+| | |
+|---|---|
+| **Résultat** | Pour le tenseur diagonal Δ_P et toute famille admissible R de partitions : Rrk_R(Δ_P) ≥ n pour tout d ≤ 5 ; pour d = 6, borne linéaire pour tout P sauf les partitions de type 2|2|2 (P = 12|34|56 : plus petit cas ouvert ; famille minimale F5) ; outils : annulation des blocs singletons, tranches génériques, aplatissement, lemme X (zéros communs de formes bilinéaires sur les paires de {1,2,3}, lemme de type Amitsur). Valeurs exactes sur F2 pour n ≤ 4. Karam (arXiv:2310.11356) écrivait qu'aucune preuve simple même de ≥ n n'était connue. |
+| **Niveau** | P+ (G31-A6, relu par G31-R1 avec deux petites corrections) ; valeurs exactes : E. |
+| **Fichiers** | `code/gen31/a6/proofs.md`, `code/gen31/r1/notes.md` |
+| **Limites** | Petits ordres seulement (d ≤ 6) ; pas de borne linéaire générale. Nouveauté vérifiée rapidement (version publiée de Karam non lue). |
+| **Avis honnête** | Progrès partiel réel sur une question publiée ; matière pour une note courte, après une relecture humaine et une recherche d'antériorité plus complète. À traiter après la validation de l'article 1. |
+
 ### B4 — Bibliothèque Lean d'outils génériques
 
 | | |
@@ -211,6 +221,7 @@ Ce fichier liste **tout ce qui peut entrer dans un article**, présent ou futur.
 |---|---|
 | 24/11/2026 | Création du registre après la génération 18. Articles 1, 2, 3 ; candidats B1 à B4. |
 | 25/11/2026 | G29-H1 (relu par G29-R3, P+) : famille de Majorana (meilleures paires équilibrées connues pour N = 2^k, k = 5 à 31 sauf k = 18 ; B2) ; coin de Bell = cas ouvert de Servedio-Viola. G29-X1, X2 : autres croisements, P_3 ; aucun gain. Non relus. |
+| 30/11/2026 | G31-A6 + G31-R1 : nouveau candidat B8 (question 1.3 de Karam, d ≤ 5), P+. |
 | 25/11/2026 | G29-U1 : seconde relecture indépendante du critère du coin (B7) : confirmé. |
 | 25/11/2026 | G28-R2 : théorème S′ relu (P+) et renforcé ; réduction vers la rigidité de Hadamard confirmée. |
 | 25/11/2026 | G28-C1, C2, O1 : coin ; théorème S′ (classes symétriques et locales quadratiques) ; lien avec la rigidité de Walsh-Hadamard ; non relus. |
