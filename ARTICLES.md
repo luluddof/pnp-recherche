@@ -201,6 +201,15 @@ Ce fichier liste **tout ce qui peut entrer dans un article**, présent ou futur.
 | **Limites** | Seulement les bornes inférieures ; les bornes supérieures des conjectures restent ouvertes. |
 | **Avis honnête** | Contribution nette mais modeste (moitié d'une conjecture récente) ; matière pour une note courte ou un message aux auteurs. À traiter après la validation de l'article 1. |
 
+### B11 — ex(Q7, C4) = 304 : le premier cas ouvert du problème d'Erdős #86
+
+- **Statut : E + P, NON RELU** (relecture G31-R6 et certification DRAT G31-A3c lancées le 30/11/2026).
+- **Contenu :** lemme de découpage (König) ; ex(Q6, C4) = 132 revérifié et classification des 122 orbites extrémales ; 2 211 orbites de graphes maximaux à 131 arêtes (certifiées DRAT) ; analyse de cas pour 305 ; borne inférieure 304 (construction connue, revérifiée).
+- **Avant :** 304 ≤ ex(Q7, C4) ≤ 308 (forum erdosproblems.com, 27/08/2026).
+- **Faiblesses :** étape 9b : 40 281 instances SAT, 11 seulement avec DRAT ; analyse de cas écrite par un seul agent.
+- **Fichiers :** `code/gen31/a3/`, `code/gen31/a3b/SUMMARY.md`.
+- **Règle :** aucune publication et aucun message sur le forum sans décision de l'auteur.
+
 ### B4 — Bibliothèque Lean d'outils génériques
 
 | | |
@@ -242,6 +251,7 @@ Ce fichier liste **tout ce qui peut entrer dans un article**, présent ou futur.
 |---|---|
 | 24/11/2026 | Création du registre après la génération 18. Articles 1, 2, 3 ; candidats B1 à B4. |
 | 25/11/2026 | G29-H1 (relu par G29-R3, P+) : famille de Majorana (meilleures paires équilibrées connues pour N = 2^k, k = 5 à 31 sauf k = 18 ; B2) ; coin de Bell = cas ouvert de Servedio-Viola. G29-X1, X2 : autres croisements, P_3 ; aucun gain. Non relus. |
+| 30/11/2026 | G31-A3 + G31-A3b : nouveau candidat B11 (ex(Q7, C4) = 304), E + P, non relu. |
 | 30/11/2026 | G31-A4 + G31-A4b : [10, 17, 28] non résolu ; pas un article. Matière possible pour une note future si la question se ferme : exclusion graduée, réductions par blocs, exemple (10, 14, 28) signé non gradué (antériorité non contrôlée : des matrices intercalaires non dyadiques sont peut-être déjà connues, voir Yiu, Yuzvinsky) ; non relu. |
 | 30/11/2026 | G31-A2 + G31-R5 : nouveau candidat B10 (Ramsey ordonné, bornes inférieures), P+. G31-A6b + R4 : B8 renforcé (d ≤ 6 : c√n), P+. |
 | 30/11/2026 | G31-A1 + G31-R3 : nouveau candidat B9 (contre-exemple Iarrobino-Kanev / Blekherman-Wesner 2.13), P+. |
