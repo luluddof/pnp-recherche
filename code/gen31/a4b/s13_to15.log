@@ -1,0 +1,13 @@
+r 10 s 13 R3b col part 0/1: A-leaves 97625, graded signable (A,B) 2014740, NONGRADED signable ext 430560
+completions to 15 lines: total 0 signable 0 NONGRADED 0
+completions to 0 lines: total 0 signable 0 NONGRADED 0
+hist (ncol,#ext,#signable ext,#nongraded signable ext):count
+  (27,11,11,0):43680
+  (28,3,0,0):343200
+  (28,3,1,0):580320
+  (28,3,3,0):811200
+  (28,7,0,0):126360
+  (28,7,1,0):11700
+  (28,7,5,4):74880
+  (28,7,7,4):18720
+  (28,19,13,7):4680

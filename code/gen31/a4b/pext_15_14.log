@@ -1,0 +1,11 @@
+r 10 s 15 R3b col part 0/1: A-leaves 97625, graded signable (A,B) 28800, NONGRADED signable ext 0
+hist (ncol,#ext,#signable ext,#nongraded signable ext):count
+  (28,1,1,0):28800
+time 13
+r 10 s 14 R3b col part 0/1: A-leaves 97625, graded signable (A,B) 253260, NONGRADED signable ext 0
+hist (ncol,#ext,#signable ext,#nongraded signable ext):count
+  (27,10,10,0):3360
+  (28,2,0,0):50400
+  (28,2,2,0):198240
+  (28,6,0,0):1260
+time 59

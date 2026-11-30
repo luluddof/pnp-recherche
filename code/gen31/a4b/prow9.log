@@ -1,0 +1,29 @@
+r 9 s 16 R4 row part 0/1: A-leaves 14123, graded signable (A,B) 86612, NONGRADED signable ext 0
+hist (ncol,#ext,#signable ext,#nongraded signable ext):count
+  (16,7,0,0):270
+  (25,7,0,0):1144
+  (26,14,0,0):12780
+  (27,21,0,0):39480
+  (28,1,1,0):1088
+  (28,21,0,0):31570
+  (28,22,1,0):280
+time 33
+r 9 s 16 R3a row part 0/1: A-leaves 879, graded signable (A,B) 12012, NONGRADED signable ext 0
+hist (ncol,#ext,#signable ext,#nongraded signable ext):count
+  (25,7,0,0):48
+  (26,14,0,0):1080
+  (27,21,0,0):5040
+  (28,1,1,0):384
+  (28,21,0,0):5412
+  (28,22,1,0):48
+time 5
+r 9 s 16 R3b row part 0/1: A-leaves 121275, graded signable (A,B) 539244, NONGRADED signable ext 0
+hist (ncol,#ext,#signable ext,#nongraded signable ext):count
+  (16,7,0,0):540
+  (25,7,0,0):6912
+  (26,14,0,0):77760
+  (27,21,0,0):241920
+  (28,7,1,0):15552
+  (28,21,0,0):196128
+  (28,25,4,0):432
+time 212

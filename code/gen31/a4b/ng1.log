@@ -1,0 +1,2 @@
+ng_sat (10, 16, 28) {'minocc': '1', 'nik': '2', 'tl': '820'} diag 6 vars 28394 clauses 1504593 xors 5426
+result None time 841.3
