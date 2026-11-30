@@ -1,0 +1,10 @@
+n=6 d=2 k=13 B=1000000000 seed=201 D=196 rank_mod_p=194 => kernel_Q<= 2; exact Q nullspace dim=2, A*K==0: True
+n=6 d=2 k=13 B=1000000000 seed=202 D=196 rank_mod_p=194 => kernel_Q<= 2; exact Q nullspace dim=2, A*K==0: True
+n=6 d=2 k=13 B=1000000000 seed=203 D=196 rank_mod_p=194 => kernel_Q<= 2; exact Q nullspace dim=2, A*K==0: True
+n=6 d=2 k=13 B=1000000000 seed=204 D=196 rank_mod_p=194 => kernel_Q<= 2; exact Q nullspace dim=2, A*K==0: True
+n=6 d=2 k=13 B=1000000000 seed=205 D=196 rank_mod_p=194 => kernel_Q<= 2; exact Q nullspace dim=2, A*K==0: True
+n=6 d=2 k=13 B=1000000000 seed=206 D=196 rank_mod_p=194 => kernel_Q<= 2; exact Q nullspace dim=2, A*K==0: True
+n=6 d=2 k=13 B=1000000000 seed=207 D=196 rank_mod_p=194 => kernel_Q<= 2; exact Q nullspace dim=2, A*K==0: True
+n=6 d=2 k=13 B=1000000000 seed=208 D=196 rank_mod_p=194 => kernel_Q<= 2; exact Q nullspace dim=2, A*K==0: True
+n=6 d=2 k=13 B=1000000000 seed=209 D=196 rank_mod_p=194 => kernel_Q<= 2; exact Q nullspace dim=2, A*K==0: True
+n=6 d=2 k=13 B=1000000000 seed=210 D=196 rank_mod_p=194 => kernel_Q<= 2; exact Q nullspace dim=2, A*K==0: True

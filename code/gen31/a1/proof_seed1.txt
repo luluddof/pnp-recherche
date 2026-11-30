@@ -1,0 +1,15 @@
+kernel of mu (mod p): 2
+dim F: 5
+linear syzygies: 5
+skew-izers: 1
+rank span{Pf} = 5 ; Pf vanish on Z: True
+ranks M(u_t): [2]
+solutions m: 12
+rank of kappa(m) over all solutions m: 2
+m1(u_t) ^ m2(u_t) != 0 for all t: True
+per-point Jacobian ranks: [7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7]  total rank: 91 (need 91 = 13*7)
+per-point: 7 independent selected eqs + remaining 3 forced by identities: True
+rank of selected 91x140 Jacobian: 91 (need 91 for Hensel)
+kappa_1, kappa_2 independent: True
+CERTIFICATE OK p = 2147483647 seed = 1
+equations hold at P and Jacobian verified by exact expansion: True

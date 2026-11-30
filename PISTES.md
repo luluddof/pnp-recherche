@@ -44,10 +44,10 @@ Priorité recommandée : pistes A et B, puis Q1\*.
 
 | Id | Piste | Question précise | Origine |
 |---|---|---|---|
-| G31-A1 | 🔄 **Persistance quadratique des Veronese ; BSR** | Valeurs exactes de qp(ν_d(P^n)) rendues rigoureuses et étendues ; contre-exemple éventuel à la conjecture 2.13 de Blekherman-Wesner (ν_2(P^6)) ; BSR ≤ mn − 3 et nouvelles bornes inférieures. | G31-E3 |
 | G31-A2 | 🔄 **Conjectures de Ramsey ordonné 4.13 et 4.22** | Valeurs exactes par SAT, construction générale de la borne inférieure, preuve de la borne supérieure, ou contre-exemple. | G31-E2 |
 | G31-A3 | 🔄 **Erdős #86 : ex(Q7, C4) ∈ [304, 308]** | Énumération des moitiés Q6 par SAT et recollement, ou SAT global avec symétries ; certificats. | G31-E1 |
 | G31-A4 | 🔄 **Formule entière de sommes de carrés [10, 17, 28]** | Existence d'une matrice intercalaire signée 10 × 17 à 28 couleurs (ouverte depuis 2018) ; ou autre case étoilée de la table. | G31-E3 |
+| G31-A1 | ⚠️ **Persistance quadratique des Veronese** (fini, non relu) | **Contre-exemple (assisté par ordinateur) à la conjecture 2.13 de Blekherman-Wesner et à la conjecture d'Iarrobino-Kanev : ν₂(P⁶), 13 points, h₄(I²) = 92 et non 91** (solide de del Pezzo V₅). Table de qp (d = 2, n ≤ 18 et autres). BSR : déjà chez Marín. `code/gen31/a1/notes.md` | G31-E3 |
 | G31-A5 | ✅ **Conjectures de l'OEIS** (fini, non relu) | Environ 60 conjectures ; preuves pour la plupart (dont A207569/A215066, A143062/A203568, A006958/A225114, A194530 ; 25 fractions S de Bala par les moments de Meixner). Textes prêts, non soumis (décision de l'auteur). `code/gen31/a5/proofs.md` | G31-E2 |
 | G31-R2 | 🔄 **Relecture des preuves OEIS non triviales** | A207569/A215066 (Andrews-Jelínek), A143062/A203568, A006958/A225114, A194530, théorème de Meixner (25 entrées), quelques triviales. | G31-A5 |
 | G31-A6 | ✅ **Problème 13 de Naslund / Q1.3 de Karam** (fini ; relu par G31-R1 : P+) | Rrk ≥ n pour tout d ≤ 5 et tout d = 6 sauf les partitions de type 2|2|2 (nouveau d'après les recherches) ; lemme X ; plus petit cas ouvert : d = 6, P = 12|34|56, famille F5. `code/gen31/a6/proofs.md` | G31-E3 |

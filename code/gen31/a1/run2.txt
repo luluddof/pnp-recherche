@@ -1,0 +1,6 @@
+(n,d)=(6,2) N=28 codim=21 dimI2=196 qp_upper=14 count_lower=14 deviations(k,ker,exp)=[(13, 2, 1)]
+(n,d)=(11,2) N=78 codim=66 dimI2=1716 qp_upper=36 count_lower=36 deviations(k,ker,exp)=[]
+(n,d)=(12,2) N=91 codim=78 dimI2=2366 qp_upper=41 count_lower=41 deviations(k,ker,exp)=[]
+(n,d)=(5,3) N=56 codim=50 dimI2=1134 qp_upper=34 count_lower=34 deviations(k,ker,exp)=[]
+(n,d)=(4,4) N=70 codim=65 dimI2=1990 qp_upper=48 count_lower=48 deviations(k,ker,exp)=[]
+(n,d)=(3,5) N=56 codim=52 dimI2=1310 qp_upper=41 count_lower=41 deviations(k,ker,exp)=[]

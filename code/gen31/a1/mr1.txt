@@ -1,0 +1,12 @@
+(n,d)=(2,2) scanned k=1..5
+(n,d)=(3,2) scanned k=1..9
+(n,d)=(4,2) scanned k=1..14
+(n,d)=(5,2) scanned k=1..20
+  (n,d)=(6,2) k=13: rank=118, C(w+1,2)=120, dim I^(2)=119 (AH-expected 119) -> NOT max rank, defect 1
+(n,d)=(6,2) scanned k=1..27
+(n,d)=(7,2) scanned k=1..35
+(n,d)=(2,3) scanned k=1..9
+(n,d)=(3,3) scanned k=1..19
+(n,d)=(2,4) scanned k=1..14
+(n,d)=(8,2) scanned k=1..44
+(n,d)=(4,3) scanned k=1..34

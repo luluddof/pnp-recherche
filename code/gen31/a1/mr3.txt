@@ -1,0 +1,7 @@
+(n,d)=(11,2) scanned k=1..77
+(n,d)=(6,3) scanned k=1..83
+(n,d)=(4,4) scanned k=1..69
+(n,d)=(3,5) scanned k=1..55
+(n,d)=(2,6) scanned k=1..27
+(n,d)=(3,6) scanned k=1..83
+(n,d)=(12,2) scanned k=1..90
