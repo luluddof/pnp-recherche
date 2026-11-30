@@ -44,7 +44,7 @@ Priorité recommandée : pistes A et B, puis Q1\*.
 
 | Id | Piste | Question précise | Origine |
 |---|---|---|---|
-| G31-E1 | 🔄 **Problèmes ouverts : base d'Erdős** | Repérer des problèmes ouverts abordables (petits cas, contre-exemple par calcul, preuve courte) ; vérifier leur statut. | Consigne du 30/11 |
+| G31-E1 | ✅ **Problèmes ouverts : base d'Erdős** (fini) | Candidats : #86 (ex(Q7, C4) ∈ [304, 308]), #85 (f(49)), #624 (N(4), n = 12), #112 (k(4,4), k(3,5)). Forte concurrence d'IA sur le forum. `code/gen31/e1/notes.md` | Consigne du 30/11 |
 | G31-E2 | 🔄 **Problèmes ouverts : OEIS et algorithmique** | Conjectures de l'OEIS (formules, nouveaux termes), petits problèmes ouverts d'algorithmique et de complexité. | Consigne du 30/11 |
 | G31-E3 | 🔄 **Problèmes ouverts proches de nos outils** | Formules de sommes de carrés [r, s, n] (tables de Yuzvinsky), rang de petits tenseurs, rigidité, matrices intercalaires, Servedio-Viola à petit k. | Consigne du 30/11 |
 | G30-S1 | ⚠️ **Coin « SWAP avec registre latéral »** (fini, non relu) | Non décidé. En fait : Paulis P1⊗P2 avec P1 ≠ P2 (pas de registre) ; P_3 n'apporte rien de plus que le SWAP. Tous les meilleurs points sont de Bell/Majorana ; idées par codes : échecs prouvés. Le modèle de Bell reste la frontière (Servedio-Viola). `code/gen30/s1/notes.md` | G29-P3 |
