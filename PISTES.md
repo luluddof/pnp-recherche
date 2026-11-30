@@ -45,6 +45,7 @@ Priorité recommandée : pistes A et B, puis Q1\*.
 | Id | Piste | Question précise | Origine |
 |---|---|---|---|
 | G31-A2 | ⚠️ **Ramsey ordonné** (fini, non relu) | Borne inférieure de la conj. 4.13 prouvée pour tous a, b ; conj. 4.7 réfléchie : borne inférieure prouvée ; R(K4, AP7) ≥ 23 ; R_ord(K3, AP9) = 20 (sans certificat). Bornes supérieures : ouvertes. `code/gen31/a2/notes.md` | G31-E2 |
+| G31-R5 | 🔄 **Relecture de G31-A2 (Ramsey ordonné)** | Définitions, preuve de la construction (4.13), résultats partiels 4.22, 4.7 réfléchie, R_ord(K3, AP9) = 20 avec preuve DRAT. | G31-A2 |
 | G31-A3 | 🔄 **Erdős #86 : ex(Q7, C4) ∈ [304, 308]** | Énumération des moitiés Q6 par SAT et recollement, ou SAT global avec symétries ; certificats. | G31-E1 |
 | G31-A1 | ✅ **Persistance quadratique des Veronese** (fini ; relu par G31-R3 : P+ ; antériorité non trouvée, livre IK non consulté) | **Contre-exemple (assisté par ordinateur) à la conjecture 2.13 de Blekherman-Wesner et à la conjecture d'Iarrobino-Kanev : ν₂(P⁶), 13 points, h₄(I²) = 92 et non 91** (solide de del Pezzo V₅). Table de qp (d = 2, n ≤ 18 et autres). BSR : déjà chez Marín. `code/gen31/a1/notes.md` | G31-E3 |
 | G31-A4 | ⚠️ **[10, 17, 28] sur ℤ** (fini, non résolu) | Impossible dans toute la famille graduée (toute dimension) ; aucun [10, 16, 28] gradué ne s'étend. Reste : existe-t-il un (10, 16, 28) non gradué ? Si non, 10*17 = 29. `code/gen31/a4/notes.md` | G31-E3 |
