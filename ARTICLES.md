@@ -175,9 +175,9 @@ Ce fichier liste **tout ce qui peut entrer dans un article**, présent ou futur.
 | | |
 |---|---|
 | **Résultat** | Pour le tenseur diagonal Δ_P et toute famille admissible R de partitions : Rrk_R(Δ_P) ≥ n pour tout d ≤ 5 ; pour d = 6, borne linéaire pour tout P sauf les partitions de type 2|2|2 (P = 12|34|56 : plus petit cas ouvert ; famille minimale F5) ; outils : annulation des blocs singletons, tranches génériques, aplatissement, lemme X (zéros communs de formes bilinéaires sur les paires de {1,2,3}, lemme de type Amitsur). Valeurs exactes sur F2 pour n ≤ 4. Karam (arXiv:2310.11356) écrivait qu'aucune preuve simple même de ≥ n n'était connue. |
-| **Niveau** | P+ (G31-A6, relu par G31-R1 avec deux petites corrections) ; valeurs exactes : E. |
+| **Niveau** | P+ (G31-A6, relu par G31-R1 ; G31-A6b, relu par G31-R4) ; valeurs exactes : E. Bilan : tout (P, R) admissible avec d ≤ 6 a un rang ≥ c√n (≥ n sauf le type 2|2|2) ; d = 7 : n^(1/3) (en partie sur une recherche automatique de A6 non relue pour d = 7). |
 | **Fichiers** | `code/gen31/a6/proofs.md`, `code/gen31/r1/notes.md` |
-| **Compléments (G31-A6b, non relu)** | Cœur 2|2|2 : Rrk ≥ c√n, donc tout (P, R) admissible avec d ≤ 6 a un rang polynomial ; d = 7 : n^(1/3) ; quatre paires : n^(1/6) ; Rrk_{F5} = n pour n ≤ 8 ; la méthode (lemme KF) est limitée à ces exposants (programme linéaire) ; une borne linéaire demande l'affirmation H0. |
+| **Compléments (G31-A6b, relu par G31-R4 : P+)** | Cœur 2|2|2 : Rrk ≥ c√n, donc tout (P, R) admissible avec d ≤ 6 a un rang polynomial ; d = 7 : n^(1/3) ; quatre paires : n^(1/6) ; Rrk_{F5} = n pour n ≤ 8 ; la méthode (lemme KF) est limitée à ces exposants (programme linéaire) ; une borne linéaire demande l'affirmation H0. |
 | **Limites** | Petits ordres seulement (d ≤ 6) ; pas de borne linéaire générale. Nouveauté vérifiée rapidement (version publiée de Karam non lue). |
 | **Avis honnête** | Progrès partiel réel sur une question publiée ; matière pour une note courte, après une relecture humaine et une recherche d'antériorité plus complète. À traiter après la validation de l'article 1. |
 
