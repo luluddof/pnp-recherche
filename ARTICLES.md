@@ -191,6 +191,16 @@ Ce fichier liste **tout ce qui peut entrer dans un article**, présent ou futur.
 | **Limites** | Antériorité : non trouvée, mais le livre d'Iarrobino-Kanev (LNM 1721) et Geramita-Gimigliano-Pitteloud (1995) n'ont pas été consultés ; BIK §6 annonçaient un « surcompte » possible sans exemple. Aucune relecture humaine. |
 | **Avis honnête** | Le résultat le plus solide et le plus intéressant de la chasse aux problèmes ouverts : un contre-exemple explicite et vérifié à une conjecture publiée. Avant toute diffusion : consulter le livre IK et GGP, puis une relecture humaine (géomètre algébriste). Matière pour une note courte. À traiter après la validation de l'article 1. |
 
+### B10 — Bornes inférieures pour des conjectures de Ramsey ordonné (MC_a et K_a contre AP_b)
+
+| | |
+|---|---|
+| **Résultat** | Borne inférieure de la conjecture 4.13 de arXiv:2604.16188 pour tous a, b ≥ 3 : R_ord(MC_a, AP_b) ≥ ⌈(a − ½)(b − 1)⌉ (gonflement ordonné du cycle C_{2a−1}) ; borne inférieure de la conjecture 4.7 « réfléchie » de arXiv:2607.06817 ; pour K_a : ≥ ⌈(a − ½)(b − 1)⌉ et bornes par jonction ; R(K4, AP7) ≥ 23 (valeur conjecturée) ; nouvelle valeur exacte R_ord(K3, AP9) = R_ord(MC3, AP9) = 20 (certificat DRAT vérifié). Les auteurs de arXiv:2611.08375 (5 nov. 2026) n'avaient pas de construction générale. |
+| **Niveau** | P+ (G31-A2, relu par G31-R5) ; valeur exacte : E certifiée (DRAT, drat-trim). |
+| **Fichiers** | `code/gen31/a2/notes.md`, `code/gen31/r5/notes.md` |
+| **Limites** | Seulement les bornes inférieures ; les bornes supérieures des conjectures restent ouvertes. |
+| **Avis honnête** | Contribution nette mais modeste (moitié d'une conjecture récente) ; matière pour une note courte ou un message aux auteurs. À traiter après la validation de l'article 1. |
+
 ### B4 — Bibliothèque Lean d'outils génériques
 
 | | |
@@ -232,6 +242,7 @@ Ce fichier liste **tout ce qui peut entrer dans un article**, présent ou futur.
 |---|---|
 | 24/11/2026 | Création du registre après la génération 18. Articles 1, 2, 3 ; candidats B1 à B4. |
 | 25/11/2026 | G29-H1 (relu par G29-R3, P+) : famille de Majorana (meilleures paires équilibrées connues pour N = 2^k, k = 5 à 31 sauf k = 18 ; B2) ; coin de Bell = cas ouvert de Servedio-Viola. G29-X1, X2 : autres croisements, P_3 ; aucun gain. Non relus. |
+| 30/11/2026 | G31-A2 + G31-R5 : nouveau candidat B10 (Ramsey ordonné, bornes inférieures), P+. G31-A6b + R4 : B8 renforcé (d ≤ 6 : c√n), P+. |
 | 30/11/2026 | G31-A1 + G31-R3 : nouveau candidat B9 (contre-exemple Iarrobino-Kanev / Blekherman-Wesner 2.13), P+. |
 | 30/11/2026 | G31-A5 : preuves de conjectures de l'OEIS (contributions OEIS possibles, pas un article ; non relu ; non soumis). |
 | 30/11/2026 | G31-A6 + G31-R1 : nouveau candidat B8 (question 1.3 de Karam, d ≤ 5), P+. |

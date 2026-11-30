@@ -1,0 +1,34 @@
+checker validation mismatches: 0
+a=3 b=3 ORD n=4 tgt=4 maxAP=2 redMC=False redclique=2 OK | REF n=4 tgt=4 AP=2 rAP=2 MC=False OK
+a=3 b=4 ORD n=7 tgt=7 maxAP=3 redMC=False redclique=2 OK | REF n=6 tgt=6 AP=3 rAP=3 MC=False OK
+a=3 b=5 ORD n=9 tgt=9 maxAP=4 redMC=False redclique=2 OK | REF n=9 tgt=9 AP=4 rAP=4 MC=False OK
+a=3 b=6 ORD n=12 tgt=12 maxAP=5 redMC=False redclique=2 OK | REF n=11 tgt=11 AP=5 rAP=5 MC=False OK
+a=3 b=7 ORD n=14 tgt=14 maxAP=6 redMC=False redclique=2 OK | REF n=14 tgt=14 AP=6 rAP=6 MC=False OK
+a=3 b=8 ORD n=17 tgt=17 maxAP=7 redMC=False redclique=2 OK | REF n=16 tgt=16 AP=7 rAP=7 MC=False OK
+a=3 b=9 ORD n=19 tgt=19 maxAP=8 redMC=False redclique=2 OK | REF n=19 tgt=19 AP=8 rAP=8 MC=False OK
+a=3 b=10 ORD n=22 tgt=22 maxAP=9 redMC=False redclique=2 OK | REF n=21 tgt=21 AP=9 rAP=9 MC=False OK
+a=4 b=3 ORD n=6 tgt=6 maxAP=2 redMC=False redclique=3 OK | REF n=6 tgt=6 AP=2 rAP=2 MC=False OK
+a=4 b=4 ORD n=10 tgt=10 maxAP=3 redMC=False redclique=3 OK | REF n=9 tgt=9 AP=3 rAP=3 MC=False OK
+a=4 b=5 ORD n=13 tgt=13 maxAP=4 redMC=False redclique=3 OK | REF n=13 tgt=13 AP=4 rAP=4 MC=False OK
+a=4 b=6 ORD n=17 tgt=17 maxAP=5 redMC=False redclique=3 OK | REF n=16 tgt=16 AP=5 rAP=5 MC=False OK
+a=4 b=7 ORD n=20 tgt=20 maxAP=6 redMC=False redclique=3 OK | REF n=20 tgt=20 AP=6 rAP=6 MC=False OK
+a=4 b=8 ORD n=24 tgt=24 maxAP=7 redMC=False redclique=3 OK | REF n=23 tgt=23 AP=7 rAP=7 MC=False OK
+a=4 b=9 ORD n=27 tgt=27 maxAP=8 redMC=False redclique=3 OK | REF n=27 tgt=27 AP=8 rAP=8 MC=False OK
+a=4 b=10 ORD n=31 tgt=31 maxAP=9 redMC=False redclique=3 OK | REF n=30 tgt=30 AP=9 rAP=9 MC=False OK
+a=5 b=3 ORD n=8 tgt=8 maxAP=2 redMC=False redclique=4 OK | REF n=8 tgt=8 AP=2 rAP=2 MC=False OK
+a=5 b=4 ORD n=13 tgt=13 maxAP=3 redMC=False redclique=4 OK | REF n=12 tgt=12 AP=3 rAP=3 MC=False OK
+a=5 b=5 ORD n=17 tgt=17 maxAP=4 redMC=False redclique=4 OK | REF n=17 tgt=17 AP=4 rAP=4 MC=False OK
+a=5 b=6 ORD n=22 tgt=22 maxAP=5 redMC=False redclique=4 OK | REF n=21 tgt=21 AP=5 rAP=5 MC=False OK
+a=5 b=7 ORD n=26 tgt=26 maxAP=6 redMC=False redclique=4 OK | REF n=26 tgt=26 AP=6 rAP=6 MC=False OK
+a=5 b=8 ORD n=31 tgt=31 maxAP=7 redMC=False redclique=4 OK | REF n=30 tgt=30 AP=7 rAP=7 MC=False OK
+a=5 b=9 ORD n=35 tgt=35 maxAP=8 redMC=False redclique=4 OK | REF n=35 tgt=35 AP=8 rAP=8 MC=False OK
+a=5 b=10 ORD n=40 tgt=40 maxAP=9 redMC=False redclique=4 OK | REF n=39 tgt=39 AP=9 rAP=9 MC=False OK
+a=6 b=3 ORD n=10 tgt=10 maxAP=2 redMC=False redclique=5 OK | REF n=10 tgt=10 AP=2 rAP=2 MC=False OK
+a=6 b=4 ORD n=16 tgt=16 maxAP=3 redMC=False redclique=5 OK | REF n=15 tgt=15 AP=3 rAP=3 MC=False OK
+a=6 b=5 ORD n=21 tgt=21 maxAP=4 redMC=False redclique=5 OK | REF n=21 tgt=21 AP=4 rAP=4 MC=False OK
+a=6 b=6 ORD n=27 tgt=27 maxAP=5 redMC=False redclique=5 OK | REF n=26 tgt=26 AP=5 rAP=5 MC=False OK
+a=6 b=7 ORD n=32 tgt=32 maxAP=6 redMC=False redclique=5 OK | REF n=32 tgt=32 AP=6 rAP=6 MC=False OK
+a=6 b=8 ORD n=38 tgt=38 maxAP=7 redMC=False redclique=5 OK | REF n=37 tgt=37 AP=7 rAP=7 MC=False OK
+a=6 b=9 ORD n=43 tgt=43 maxAP=8 redMC=False redclique=5 OK | REF n=43 tgt=43 AP=8 rAP=8 MC=False OK
+a=6 b=10 ORD n=49 tgt=49 maxAP=9 redMC=False redclique=5 OK | REF n=48 tgt=48 AP=9 rAP=9 MC=False OK
+family failures 0
