@@ -49,6 +49,7 @@ Priorité recommandée : pistes A et B, puis Q1\*.
 | G31-A3 | 🔄 **Erdős #86 : ex(Q7, C4) ∈ [304, 308]** | Énumération des moitiés Q6 par SAT et recollement, ou SAT global avec symétries ; certificats. | G31-E1 |
 | G31-A4 | 🔄 **Formule entière de sommes de carrés [10, 17, 28]** | Existence d'une matrice intercalaire signée 10 × 17 à 28 couleurs (ouverte depuis 2018) ; ou autre case étoilée de la table. | G31-E3 |
 | G31-A5 | 🔄 **Fonctions génératrices conjecturées de l'OEIS (Bala)** | A048285, A118301, A053253, A113411, A033686, A143062, A292042, A158691, puis d'autres : statut, contrôle, preuve. | G31-E2 |
+| G31-R1 | 🔄 **Relecture de G31-A6 (Naslund 13)** | Cas d = 4, mouvements, lemme X, recherche automatique (d ≤ 5), valeurs exactes, nouveauté. | G31-A6 |
 | G31-A6 | ⚠️ **Problème 13 de Naslund / Q1.3 de Karam** (fini, non relu) | Rrk ≥ n pour tout d ≤ 5 et tout d = 6 sauf P = 12|34|56 (nouveau ? à relire) ; lemme X ; plus petit cas ouvert : d = 6, P = 12|34|56, famille F5. `code/gen31/a6/proofs.md` | G31-E3 |
 | G31-A7 | 🔄 **Erdős #85 : f(49)** | Graphe sans C4 à 49 sommets de degré minimum 7 ? (⇔ R(C4, K_{1,42}) = 50) ; SAT avec structure forcée, ou construction depuis ER_7. | G31-E1 |
 | G31-A8 | 🔄 **Réseaux de tri de profondeur 13 pour 29 à 32 canaux** | Méthode de Wang (préfixes symétriques + SAT) ; vérification par le principe 0-1. | G31-E2 |
