@@ -45,7 +45,7 @@ Priorité recommandée : pistes A et B, puis Q1\*.
 | Id | Piste | Question précise | Origine |
 |---|---|---|---|
 | G31-E1 | ✅ **Problèmes ouverts : base d'Erdős** (fini) | Candidats : #86 (ex(Q7, C4) ∈ [304, 308]), #85 (f(49)), #624 (N(4), n = 12), #112 (k(4,4), k(3,5)). Forte concurrence d'IA sur le forum. `code/gen31/e1/notes.md` | Consigne du 30/11 |
-| G31-E2 | 🔄 **Problèmes ouverts : OEIS et algorithmique** | Conjectures de l'OEIS (formules, nouveaux termes), petits problèmes ouverts d'algorithmique et de complexité. | Consigne du 30/11 |
+| G31-E2 | ✅ **Problèmes ouverts : OEIS et algorithmique** (fini) | Candidats : conjectures de Ramsey ordonné 4.13 et 4.22 ; réseaux de tri de profondeur 13 pour 29 à 32 canaux ; fonctions génératrices de Bala (OEIS) ; A034917 a(13). `code/gen31/e2/notes.md` | Consigne du 30/11 |
 | G31-E3 | 🔄 **Problèmes ouverts proches de nos outils** | Formules de sommes de carrés [r, s, n] (tables de Yuzvinsky), rang de petits tenseurs, rigidité, matrices intercalaires, Servedio-Viola à petit k. | Consigne du 30/11 |
 | G30-S1 | ⚠️ **Coin « SWAP avec registre latéral »** (fini, non relu) | Non décidé. En fait : Paulis P1⊗P2 avec P1 ≠ P2 (pas de registre) ; P_3 n'apporte rien de plus que le SWAP. Tous les meilleurs points sont de Bell/Majorana ; idées par codes : échecs prouvés. Le modèle de Bell reste la frontière (Servedio-Viola). `code/gen30/s1/notes.md` | G29-P3 |
 | G29-P3 | ❌ **Coin « anneau bon marché » de P_3** (fini, non relu) | Pas plus facile que le SWAP à ce jour. Théorème S′₃ (classes symétriques et locales : quadratique). Modèle de Pauli : équivaut au coin « SWAP avec registre latéral » (relaxation de Servedio-Viola). Points exacts jusqu'à N = 32. `code/gen29/p3/notes.md` | G29-X2 |
