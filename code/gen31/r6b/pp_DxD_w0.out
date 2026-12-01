@@ -1,0 +1,6 @@
+start wid 0 W 1 |SA| 694 |SB todo| 694 already done (all workers) 0
+start wid 0 W 1 |SA| 694 |SB todo| 452 already done (all workers) 242
+start wid 0 W 1 |SA| 694 |SB todo| 378 already done (all workers) 316
+worker done 0
+start wid 0 W 1 |SA| 694 |SB todo| 0 already done (all workers) 694
+worker done 0

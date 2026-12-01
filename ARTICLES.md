@@ -203,10 +203,10 @@ Ce fichier liste **tout ce qui peut entrer dans un article**, présent ou futur.
 
 ### B11 — ex(Q7, C4) = 304 : le premier cas ouvert du problème d'Erdős #86
 
-- **Statut : P+ et E** (relecture adverse G31-R6 avec code indépendant : aucune erreur ; DRAT complet de l'étape 9b par G31-A3c ; 30/11/2026). Parties seulement échantillonnées dans la vérification indépendante : D × D, m(B), 9b avec un autre encodage.
+- **Statut : P+ et E** (relecture adverse G31-R6 avec code indépendant : aucune erreur ; DRAT complet de l'étape 9b par G31-A3c ; 30/11/2026). Le 01/12/2026, G31-R6b a refait en entier les parties que R6 avait échantillonnées (D × D, m(B), 9b avec un deuxième encodage, DRAT vérifié) : aucune erreur.
 - **Contenu :** lemme de découpage (König) ; ex(Q6, C4) = 132 revérifié et classification des 122 orbites extrémales ; 2 211 orbites de graphes maximaux à 131 arêtes (certifiées DRAT) ; analyse de cas pour 305 ; borne inférieure 304 (construction connue, revérifiée).
 - **Avant :** 304 ≤ ex(Q7, C4) ≤ 308 (forum erdosproblems.com, 27/08/2026).
-- **Faiblesses :** certaines énumérations hors SAT (paires, couplages) n'ont pas de certificat formel. Étape 9b : les 40 281 instances ont une preuve DRAT vérifiée (G31-A3c, 30/11/2026).
+- **Faiblesses :** les énumérations hors SAT (paires, couplages) n'ont pas de certificat formel (elles sont faites deux fois, avec du code indépendant). Étape 9b : les 40 281 instances ont une preuve DRAT vérifiée (G31-A3c, 30/11/2026).
 - **Fichiers :** `code/gen31/a3/`, `code/gen31/a3b/SUMMARY.md`.
 - **Règle :** aucune publication et aucun message sur le forum sans décision de l'auteur.
 
