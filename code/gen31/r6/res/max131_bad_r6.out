@@ -1,0 +1,11 @@
+rep 0 blocked 3818 -> UNSAT 69.2s
+rep 1 blocked 394 -> UNSAT 61.6s
+rep 2 blocked 2729 -> UNSAT 78.6s
+rep 3 blocked 1464 -> UNSAT 41.0s
+rep 4 blocked 259 -> UNSAT 78.3s
+rep 5 blocked 81 -> UNSAT 53.5s
+rep 6 blocked 7968 -> UNSAT 102.5s
+rep 7 blocked 504 -> UNSAT 80.5s
+rep 8 blocked 288 -> UNSAT 30.0s
+rep 9 blocked 468 -> UNSAT 63.7s
+rep 10 blocked 3654 -> UNSAT 81.4s

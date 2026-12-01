@@ -1,0 +1,3 @@
+rep 0 |A|=56 blocked 0 -> SAT 1.9s edges 132 C4 0
+rep 1 |A|=56 blocked 0 -> SAT 9.0s edges 132 C4 0
+rep 2 |A|=56 blocked 0 -> SAT 3.0s edges 132 C4 0
